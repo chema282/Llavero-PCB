@@ -1,0 +1,13 @@
+# KiCad temporary & backup files
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+~*.lck
+fp-info-cache
+
+# OS / Editor
+.DS_Store
+Thumbs.db
